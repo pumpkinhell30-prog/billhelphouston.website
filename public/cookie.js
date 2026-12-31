@@ -1,0 +1,1 @@
+(function(){var b=document.getElementById('cookie'),ok;try{ok=localStorage.getItem('cookie-ok')}catch(e){}if(ok)return;b.hidden=false;b.querySelector('button').onclick=function(){b.hidden=true;try{localStorage.setItem('cookie-ok','1')}catch(e){}}})();
